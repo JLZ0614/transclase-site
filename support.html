@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Support · Transclase</title>
-<meta name="description" content="Setup, troubleshooting and contact for Transclase.">
+<title>支持 · Transclase</title>
+<meta name="description" content="Transclase 支持：安装要求、配置步骤、常见问题与联系方式。">
 <link rel="icon" href="img/icon.png">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css?v=12">
 <script>
   (function () {
     var saved = null;
@@ -17,119 +18,178 @@
     document.documentElement.setAttribute("lang", lang === "zh" ? "zh-Hans" : "en");
   })();
 </script>
-<style>
-  .doc { max-width: 760px; padding: 56px 0 80px; }
-  .doc h1 { font-size: clamp(30px, 4vw, 42px); margin: 0 0 10px; letter-spacing: -0.03em; }
-  .doc h2 { font-size: 20px; margin: 40px 0 10px; }
-  .doc h3 { font-size: 15px; margin: 24px 0 6px; }
-  .doc p, .doc li { color: var(--muted); font-size: 15px; }
-  .doc ol, .doc ul { margin: 8px 0 0 20px; padding: 0; }
-  .doc li { margin-bottom: 6px; }
-  .doc code { background: #f3f6fb; border-radius: 5px; padding: 1px 5px; font-size: 13px; }
-</style>
 </head>
 <body>
+<div class="orbs" aria-hidden="true"><span></span><span></span><span></span></div>
 
-<nav>
-  <div class="wrap">
-    <a class="brand" href="index.html"><img src="img/icon.png" alt="Transclase">Transclase</a>
-    <div class="links">
-      <a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a>
-      <a href="privacy.html"><span class="zh">隐私</span><span class="en">Privacy</span></a>
-      <button class="lang" id="langToggle" type="button">EN</button>
+<header class="nav">
+  <a class="wordmark" href="index.html">
+    <img src="img/icon.png" alt="">
+    <span>Transclase</span>
+  </a>
+  <div class="nav-right">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="zh">中文</button>
+      <button type="button" data-set="en">EN</button>
     </div>
   </div>
-</nav>
+</header>
 
-<main class="wrap doc">
-  <h1><span class="zh">支持</span><span class="en">Support</span></h1>
-  <p class="meta">
-    <span class="zh">适用于 Transclase 1.13.0 及之后的 macOS / iPhone / iPad 版本</span>
-    <span class="en">For Transclase 1.13.0 and later on macOS, iPhone and iPad</span>
-  </p>
+<main>
+  <section class="page-hero">
+    <p class="eyebrow">
+      <span class="zh">支持</span>
+      <span class="en">Support</span>
+    </p>
+    <h1 class="display">
+      <span class="zh">遇到问题？</span>
+      <span class="en">Need help?</span>
+    </h1>
+    <p class="lede">
+      <span class="zh">从安装到配置，先看这里；仍未解决可以直接写信给我们。</span>
+      <span class="en">Setup, configuration and common issues — and a real person to email if you're still stuck.</span>
+    </p>
+    <p class="updated">
+      <span class="zh">适用于 1.13.0 及之后版本 · macOS 26 / iOS 26 / iPadOS 26</span>
+      <span class="en">For 1.13.0 and later · macOS 26 / iOS 26 / iPadOS 26</span>
+    </p>
+  </section>
 
-  <h2><span class="zh">系统要求</span><span class="en">Requirements</span></h2>
-  <ul>
-    <li><span class="zh">macOS 26 或更高（Apple Silicon）</span><span class="en">macOS 26 or later on Apple Silicon</span></li>
-    <li><span class="zh">iOS / iPadOS 26 或更高</span><span class="en">iOS / iPadOS 26 or later</span></li>
-    <li><span class="zh">语音与翻译模型需要约 1–2 GB 可用空间</span><span class="en">About 1–2 GB free for the speech and translation models</span></li>
-  </ul>
+  <article class="prose">
 
-  <h2><span class="zh">首次使用</span><span class="en">Getting started</span></h2>
-  <ol>
-    <li><span class="zh">打开 App，允许麦克风与语音识别权限</span><span class="en">Open the app and allow microphone and speech recognition access</span></li>
-    <li><span class="zh">设置 → 翻译模型，确认选中「系统离线翻译」</span><span class="en">Settings → Translation model, keep “System offline translation” selected</span></li>
-    <li><span class="zh">如提示语言包未下载，进入语言包页面选择目标语言并下载</span><span class="en">If a language pack is missing, open the packs page and download your target language</span></li>
-    <li><span class="zh">回到首页点「开始听课」；只想转写时用「语音笔记」</span><span class="en">Tap Start on the home screen — or Voice Notes to transcribe without translating</span></li>
-  </ol>
+    <h2><span class="no">01</span><span class="zh">联系我们</span><span class="en">Contact us</span></h2>
+    <p>
+      <span class="zh">技术问题、功能建议、隐私相关询问，都可以直接邮件联系开发者本人。通常 1–2 个工作日内回复。</span>
+      <span class="en">For bugs, feature requests or privacy questions, email the developer directly. Replies usually within 1–2 business days.</span>
+    </p>
+    <div class="contact-block">
+      <p style="margin:0 0 6px"><a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a></p>
+      <p style="margin:0;color:var(--muted);font-size:13.5px">
+        <span class="zh">支持语言：中文、English</span>
+        <span class="en">Supported in Chinese and English</span>
+      </p>
+    </div>
 
-  <h2><span class="zh">配置云端模型（可选）</span><span class="en">Adding a model provider (optional)</span></h2>
-  <ol>
-    <li><span class="zh">设置 → 翻译模型 → 添加模型供应商</span><span class="en">Settings → Translation model → Add provider</span></li>
-    <li><span class="zh">在「从预设填充」中选择厂商，地址与模型名会自动填好</span><span class="en">Pick a vendor from “Fill from preset” — address and model names are filled in</span></li>
-    <li><span class="zh">粘贴 API Key，点「测试 API 连接」</span><span class="en">Paste your API key and tap “Test API connection”</span></li>
-    <li><span class="zh">看到连接成功后点完成，再在列表中选中该供应商</span><span class="en">When it succeeds, tap Done and select the provider in the list</span></li>
-  </ol>
-  <p>
-    <span class="zh">接入自建中转时，添加时直接填写兼容 OpenAI 的地址（通常以 <code>/v1</code> 结尾）与模型名。地址为 <code>http://</code> 时仅支持局域网。</span>
-    <span class="en">For a self-hosted relay, enter an OpenAI-compatible address (usually ending in <code>/v1</code>) and the model name. <code>http://</code> addresses only work on the local network.</span>
-  </p>
+    <h2><span class="no">02</span><span class="zh">系统要求</span><span class="en">Requirements</span></h2>
+    <ul>
+      <li><span class="zh">macOS 26 或更高（Apple Silicon 机型）</span><span class="en">macOS 26 or later on Apple Silicon</span></li>
+      <li><span class="zh">iOS / iPadOS 26 或更高</span><span class="en">iOS / iPadOS 26 or later</span></li>
+      <li><span class="zh">语音识别与翻译模型需约 1–2 GB 可用空间</span><span class="en">About 1–2 GB free for the speech and translation models</span></li>
+      <li><span class="zh">需要麦克风与语音识别权限</span><span class="en">Microphone and speech recognition permission required</span></li>
+    </ul>
 
-  <h2><span class="zh">常见问题</span><span class="en">Troubleshooting</span></h2>
+    <h2><span class="no">03</span><span class="zh">首次使用</span><span class="en">Getting started</span></h2>
+    <ol>
+      <li><span class="zh">打开 App，允许麦克风与语音识别权限</span><span class="en">Open the app and allow microphone and speech recognition access</span></li>
+      <li><span class="zh">设置 → 翻译模型，确认选中「系统离线翻译」</span><span class="en">Settings → Translation model, keep “System offline translation” selected</span></li>
+      <li><span class="zh">如提示语言包未下载，进入语言包页面下载目标语言</span><span class="en">If a pack is missing, download your target language from the packs page</span></li>
+      <li><span class="zh">点「开始听课」；只想转写不翻译时用「语音笔记」</span><span class="en">Tap Start — or Voice Notes to transcribe without translating</span></li>
+    </ol>
 
-  <h3><span class="zh">点开始后没有字幕</span><span class="en">No captions after starting</span></h3>
-  <p>
-    <span class="zh">多半是识别模型未下载或麦克风未授权。检查设置 → 翻译模型顶部的提示，以及系统设置中的麦克风、语音识别权限。</span>
-    <span class="en">Most likely the speech model is missing or microphone access was denied. Check the hint at the top of Settings → Translation model and the permission switches in the system settings.</span>
-  </p>
+    <h2><span class="no">04</span><span class="zh">配置云端模型（可选）</span><span class="en">Adding a provider (optional)</span></h2>
+    <ol>
+      <li><span class="zh">设置 → 翻译模型 → 添加模型供应商</span><span class="en">Settings → Translation model → Add provider</span></li>
+      <li><span class="zh">在「从预设填充」中选择厂商，地址与模型名自动填好</span><span class="en">Pick a vendor from “Fill from preset” — address and models are filled in</span></li>
+      <li><span class="zh">粘贴 API Key，点「测试 API 连接」确认可用</span><span class="en">Paste your API key and tap “Test API connection”</span></li>
+      <li><span class="zh">成功后点完成，并在列表里选中该供应商</span><span class="en">When it succeeds, tap Done and select the provider</span></li>
+    </ol>
+    <p>
+      <span class="zh">接入自建中转时，直接填写兼容 OpenAI 的地址（通常以 <code>/v1</code> 结尾）与模型名。<code>http://</code> 地址仅支持局域网。</span>
+      <span class="en">For a self-hosted relay, enter an OpenAI-compatible address (usually ending in <code>/v1</code>) and the model name. <code>http://</code> only works on the local network.</span>
+    </p>
 
-  <h3><span class="zh">有原文但没有译文</span><span class="en">Original text appears but no translation</span></h3>
-  <p>
-    <span class="zh">确认翻译语言包已下载、所选服务商可用（点「测试 API 连接」）。单行失败时点那一行即可单独重译。</span>
-    <span class="en">Make sure the translation pack is downloaded and the selected provider responds to “Test API connection”. Tap a failed line to retry it on its own.</span>
-  </p>
+    <h2><span class="no">05</span><span class="zh">常见问题</span><span class="en">FAQ</span></h2>
 
-  <h3><span class="zh">提示 HTTP 401 / 402 / 404</span><span class="en">HTTP 401 / 402 / 404</span></h3>
-  <ul>
-    <li><span class="zh"><strong>401</strong>：API Key 无效或已失效</span><span class="en"><strong>401</strong> — the API key is invalid or revoked</span></li>
-    <li><span class="zh"><strong>402</strong>：服务商账户余额不足（与 App 无关）</span><span class="en"><strong>402</strong> — the provider account is out of credit (not an app issue)</span></li>
-    <li><span class="zh"><strong>404</strong>：接口地址不对，检查是否漏了 <code>/v1</code></span><span class="en"><strong>404</strong> — wrong endpoint, check for a missing <code>/v1</code></span></li>
-  </ul>
+    <details class="faq">
+      <summary><span class="zh">点开始后没有字幕</span><span class="en">No captions after starting</span></summary>
+      <div class="faq-body">
+        <p><span class="zh">先看设置 → 翻译模型顶部的提示：若识别模型未下载，点击下载即可。再检查系统设置 → 隐私与安全性 → 麦克风 / 语音识别，确认已允许本 App。</span><span class="en">Check the hint at the top of Settings → Translation model; if the speech model is missing, download it. Then verify microphone and speech recognition are allowed for this app in system settings.</span></p>
+      </div>
+    </details>
 
-  <h3><span class="zh">字幕满屏后不自动滚动</span><span class="en">Captions stop scrolling once the page fills</span></h3>
-  <p>
-    <span class="zh">检查 设置 → 显示 →「自动跟随最新字幕」是否开启。手动向上翻动会暂停跟随，右下角的箭头可回到最新。</span>
-    <span class="en">Check Settings → Display → “Follow the latest caption”. Scrolling up pauses following; the arrow at the bottom right returns to the newest line.</span>
-  </p>
+    <details class="faq">
+      <summary><span class="zh">有原文但没有译文</span><span class="en">Original text but no translation</span></summary>
+      <div class="faq-body">
+        <p><span class="zh">确认翻译语言包已下载；若使用云端模型，点「测试 API 连接」看是否成功。单行失败时点那一行即可单独重译。</span><span class="en">Make sure the translation pack is downloaded; if you use a cloud provider, check “Test API connection”. Tap a failed line to retry it on its own.</span></p>
+      </div>
+    </details>
 
-  <h3><span class="zh">逐字稿在哪里</span><span class="en">Where are my transcripts</span></h3>
-  <p>
-    <span class="zh">在 App 内「工作区」中，可重命名、分文件夹、拖动排序或批量删除。导出为 <code>.txt</code>，包含原文、译文与要点。</span>
-    <span class="en">In the workspace inside the app — rename, group into folders, drag to reorder or delete in bulk. Exports are <code>.txt</code> with original text, translation and summaries.</span>
-  </p>
+    <details class="faq">
+      <summary><span class="zh">提示 HTTP 401 / 402 / 404</span><span class="en">HTTP 401 / 402 / 404</span></summary>
+      <div class="faq-body">
+        <ul>
+          <li><span class="zh"><strong>401</strong> — API Key 无效、过期或复制不完整</span><span class="en"><strong>401</strong> — API key invalid, expired or truncated</span></li>
+          <li><span class="zh"><strong>402</strong> — 服务商账户余额不足，与本 App 无关</span><span class="en"><strong>402</strong> — provider account out of credit (not an app issue)</span></li>
+          <li><span class="zh"><strong>404</strong> — 接口地址不对，检查是否漏了 <code>/v1</code></span><span class="en"><strong>404</strong> — wrong endpoint; check for a missing <code>/v1</code></span></li>
+        </ul>
+      </div>
+    </details>
 
-  <h3><span class="zh">AI 助手没有内容</span><span class="en">The assistant stays empty</span></h3>
-  <p>
-    <span class="zh">助手需要先配置模型服务商并填入 API Key。打开助手面板会显示配置步骤。</span>
-    <span class="en">The assistant needs a model provider and API key first. Opening the panel shows the four setup steps.</span>
-  </p>
+    <details class="faq">
+      <summary><span class="zh">管理员/学校限制了麦克风权限</span><span class="en">Microphone blocked by a managed device</span></summary>
+      <div class="faq-body">
+        <p><span class="zh">如果设备由学校或公司管理（MDM），权限可能被策略锁定。请联系设备管理员，或改用个人设备。</span><span class="en">On a school- or company-managed device (MDM), permissions may be locked by policy. Contact your device administrator or use a personal device.</span></p>
+      </div>
+    </details>
 
-  <h2><span class="zh">仍然无法解决</span><span class="en">Still stuck</span></h2>
-  <p>
-    <span class="zh">请邮件联系，并附上 App 版本号、设备型号与系统版本、问题截图或报错原文、复现步骤。通常 1–2 个工作日内回复。</span>
-    <span class="en">Email us with the app version, device and OS version, a screenshot or the exact error text, and the steps to reproduce. Replies usually within 1–2 business days.</span>
-  </p>
-  <p><a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a></p>
+    <details class="faq">
+      <summary><span class="zh">字幕满屏后不自动跟随</span><span class="en">Captions stop following</span></summary>
+      <div class="faq-body">
+        <p><span class="zh">检查 设置 → 显示 →「自动跟随最新字幕」是否开启。手动向上翻会暂停跟随，右下角箭头可回到最新。</span><span class="en">Check Settings → Display → “Follow the latest caption”. Scrolling up pauses following; the arrow at the bottom right returns to the newest line.</span></p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary><span class="zh">逐字稿在哪里</span><span class="en">Where are my transcripts</span></summary>
+      <div class="faq-body">
+        <p><span class="zh">在 App 内「工作区」中，可重命名、分文件夹、拖动排序或批量删除；导出为 <code>.txt</code>，包含原文、译文与要点。macOS 上还能在访达中显示文件。</span><span class="en">In the workspace — rename, group into folders, reorder or delete in bulk. Exports are <code>.txt</code> with original text, translation and summaries. On macOS you can reveal files in Finder.</span></p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary><span class="zh">AI 助手没有内容</span><span class="en">The assistant stays empty</span></summary>
+      <div class="faq-body">
+        <p><span class="zh">助手需要先配置模型服务商并填入 API Key。打开助手面板会显示配置步骤；配置完成后可点「总结」或直接提问。</span><span class="en">The assistant needs a model provider and API key. Opening the panel shows the setup steps; afterwards tap Summarise or just ask a question.</span></p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary><span class="zh">耗电与发热</span><span class="en">Battery and heat</span></summary>
+      <div class="faq-body">
+        <p><span class="zh">实时语音识别属于持续高负载任务。建议插电使用、降低屏幕亮度；不需要译文时改用「语音笔记」，可显著减少计算量。</span><span class="en">Live speech recognition is a sustained heavy task. Use power when possible and lower screen brightness; Voice Notes reduces load considerably when you don't need translation.</span></p>
+      </div>
+    </details>
+
+    <h2><span class="no">06</span><span class="zh">购买与退款</span><span class="en">Purchases and refunds</span></h2>
+    <p>
+      <span class="zh">本 App 通过 App Store 销售，所有支付与退款均由 Apple 处理，开发者无法直接退款或访问你的支付信息。需要退款时，请前往 Apple 的「报告问题」页面按流程申请。</span>
+      <span class="en">The app is sold through the App Store. All payments and refunds are handled by Apple; the developer cannot issue refunds or access your payment details. To request a refund, use Apple's “Report a Problem” page.</span>
+    </p>
+    <p>
+      <span class="zh">同一 Apple ID 可在自己的设备上重复下载，无需再次付费。</span>
+      <span class="en">With the same Apple ID you can re-download on your own devices at no extra cost.</span>
+    </p>
+
+    <h2><span class="no">07</span><span class="zh">反馈时请附上</span><span class="en">What to include</span></h2>
+    <ul>
+      <li><span class="zh">App 版本号（设置 → 关于）</span><span class="en">App version (Settings → About)</span></li>
+      <li><span class="zh">设备型号与系统版本</span><span class="en">Device model and OS version</span></li>
+      <li><span class="zh">问题截图或报错原文</span><span class="en">A screenshot or the exact error text</span></li>
+      <li><span class="zh">复现步骤（例如：开始录音 30 秒后锁屏）</span><span class="en">Steps to reproduce (e.g. lock the screen 30 seconds into a recording)</span></li>
+    </ul>
+    <p>
+      <span class="zh">这些信息能大幅加快定位速度。谢谢你帮助改进这个 App。</span>
+      <span class="en">These details make fixes much faster. Thank you for helping improve the app.</span>
+    </p>
+
+  </article>
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="foot">
     <span>© 2026 Transclase</span>
-    <span>·</span>
     <a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a>
-    <span>·</span>
     <a href="privacy.html"><span class="zh">隐私</span><span class="en">Privacy</span></a>
-    <span>·</span>
     <a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a>
   </div>
 </footer>
@@ -137,16 +197,23 @@
 <script>
   (function () {
     var root = document.documentElement;
-    var toggle = document.getElementById("langToggle");
-    function label() { toggle.textContent = root.getAttribute("data-lang") === "zh" ? "EN" : "中文"; }
-    label();
-    toggle.addEventListener("click", function () {
-      var next = root.getAttribute("data-lang") === "zh" ? "en" : "zh";
-      root.setAttribute("data-lang", next);
-      root.setAttribute("lang", next === "zh" ? "zh-Hans" : "en");
-      try { localStorage.setItem("transclase.lang", next); } catch (e) {}
-      label();
+    var buttons = document.querySelectorAll(".lang button");
+    function sync() {
+      var lang = root.getAttribute("data-lang");
+      buttons.forEach(function (b) {
+        b.classList.toggle("active", b.getAttribute("data-set") === lang);
+      });
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var next = b.getAttribute("data-set");
+        root.setAttribute("data-lang", next);
+        root.setAttribute("lang", next === "zh" ? "zh-Hans" : "en");
+        try { localStorage.setItem("transclase.lang", next); } catch (e) {}
+        sync();
+      });
     });
+    sync();
   })();
 </script>
 

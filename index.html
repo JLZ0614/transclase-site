@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Transclase — Live lecture translation</title>
-<meta name="description" content="Transclase 是一款课堂实时翻译工具：语音识别与翻译在本机完成，双语字幕同屏显示，逐字稿可导出。">
+<title>Transclase — Never miss a word</title>
+<meta name="description" content="Transclase 课堂实时翻译：语音识别与翻译在本机完成，双语字幕与演讲者同步。">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=12">
 <script>
   (function () {
     var saved = null;
@@ -20,112 +20,196 @@
 </script>
 </head>
 <body>
+<div class="orbs" aria-hidden="true"><span></span><span></span><span></span></div>
 
-<nav>
-  <div class="wrap">
-    <a class="brand" href="#top"><img src="img/icon.png" alt="Transclase">Transclase</a>
-    <div class="links">
-      <a href="privacy.html"><span class="zh">隐私</span><span class="en">Privacy</span></a>
-      <a href="support.html"><span class="zh">支持</span><span class="en">Support</span></a>
-      <button class="lang" id="langToggle" type="button">EN</button>
+
+<header class="nav">
+  <a class="wordmark" href="#top">
+    <img src="img/icon.png" alt="">
+    <span>Transclase</span>
+  </a>
+  <div class="nav-right">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="zh">中文</button>
+      <button type="button" data-set="en">EN</button>
     </div>
   </div>
-</nav>
+</header>
 
 <main id="top">
 
-  <section class="hero wrap">
-    <img class="hero-logo" src="img/icon.png" alt="Transclase">
-    <h1>Transclase</h1>
-    <p class="tagline">
-      <span class="zh">课堂实时翻译，音频不出设备。</span>
-      <span class="en">Live lecture translation. Audio never leaves your device.</span>
+  <section class="hero">
+    <p class="eyebrow">
+      <span class="zh">实时课堂翻译</span>
+      <span class="en">Live lecture translation</span>
     </p>
 
-    <svg class="art" viewBox="6 34 448 236" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Transclase">
-      <defs>
-        <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#67E8F9"/>
-          <stop offset="1" stop-color="#2563EB"/>
-        </linearGradient>
-        <linearGradient id="haze" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#67E8F9" stop-opacity="0.45"/>
-          <stop offset="1" stop-color="#7C3AED" stop-opacity="0.3"/>
-        </linearGradient>
-        <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
-          <feGaussianBlur stdDeviation="22"/>
-        </filter>
-        <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
-          <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#1B3A78" flood-opacity="0.10"/>
-        </filter>
-      </defs>
+    <h1 class="display">
+      <span class="zh">听懂每一堂课。</span>
+      <span class="en">Never miss a word.</span>
+    </h1>
 
-      <circle cx="128" cy="96" r="86" fill="url(#haze)" filter="url(#blur)"/>
-      <circle cx="336" cy="212" r="92" fill="url(#haze)" filter="url(#blur)"/>
+    <p class="sub">
+      <span class="zh">音频不出设备，译文与演讲者同步。</span>
+      <span class="en">On-device. In sync with the speaker.</span>
+    </p>
 
-      <g filter="url(#soft)">
-        <rect x="172" y="44" width="120" height="120" rx="32" fill="#fff" stroke="#E8ECF4"/>
-      </g>
-      <rect x="210" y="88" width="13" height="32" rx="6.5" fill="url(#brand)"/>
-      <rect x="231" y="76" width="13" height="56" rx="6.5" fill="url(#brand)"/>
-      <rect x="252" y="94" width="13" height="20" rx="6.5" fill="url(#brand)"/>
+    <div class="figure" aria-hidden="true">
+      <svg viewBox="0 0 720 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#67E8F9"/>
+            <stop offset="0.55" stop-color="#2563EB"/>
+            <stop offset="1" stop-color="#7C3AED"/>
+          </linearGradient>
+          <radialGradient id="glow" cx="0.36" cy="0.5" r="0.6">
+            <stop offset="0" stop-color="#67E8F9" stop-opacity="0.20"/>
+            <stop offset="0.5" stop-color="#2563EB" stop-opacity="0.08"/>
+            <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#2563EB"/>
+            <stop offset="1" stop-color="#7C3AED"/>
+          </linearGradient>
+        </defs>
 
-      <g filter="url(#soft)">
-        <rect x="84" y="188" width="292" height="76" rx="22" fill="#fff" stroke="#E8ECF4"/>
-      </g>
-      <rect x="108" y="210" width="188" height="8" rx="4" fill="#E6EBF4"/>
-      <rect x="108" y="228" width="234" height="11" rx="5.5" fill="url(#brand)" opacity="0.9"/>
-      <rect x="108" y="247" width="132" height="8" rx="4" fill="#EEF2F9"/>
+        <rect x="0" y="0" width="720" height="220" fill="url(#glow)"/>
 
-      <circle cx="352" cy="128" r="5" fill="url(#brand)" opacity="0.8"/>
-      <circle cx="104" cy="160" r="3.5" fill="#2563EB" opacity="0.3"/>
-    </svg>
+        <!-- original language line -->
+        <line x1="28" y1="78" x2="560" y2="78" stroke="#E4E9F2" stroke-width="1.5"/>
 
-    <div class="cta">
-      <a class="btn btn-primary" href="#download"><span class="zh">获取 App</span><span class="en">Get the app</span></a>
+        <!-- translation line with a gradient accent -->
+        <line x1="28" y1="118" x2="692" y2="118" stroke="url(#hair)" stroke-width="1.75" opacity="0.85"/>
+
+        <!-- the voice: an oscillating line that settles into speech -->
+        <path d="M44 132
+                 C 62 132, 66 104, 84 104
+                 C 102 104, 106 150, 124 150
+                 C 142 150, 146 88, 164 88
+                 C 182 88, 186 160, 204 160
+                 C 222 160, 226 96, 244 96
+                 C 262 96, 266 140, 284 140
+                 C 302 140, 306 116, 322 118
+                 C 366 118, 420 118, 560 118"
+              stroke="url(#wave)" stroke-width="2.25" stroke-linecap="round"/>
+
+        <!-- a few drifting particles -->
+        <circle cx="300" cy="56" r="2.6" fill="#67E8F9"/>
+        <circle cx="392" cy="66" r="1.8" fill="#2563EB" opacity="0.55"/>
+        <circle cx="512" cy="54" r="2.2" fill="#7C3AED" opacity="0.5"/>
+      </svg>
     </div>
-    <p class="meta">
+
+    <p class="cta">
+      <!-- 上架后把 href 换成真实的 App Store 链接即可 -->
+      <a class="btn-store" href="#" data-store-link>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17.05 12.53c-.02-2.02 1.65-2.99 1.72-3.04-.94-1.37-2.4-1.56-2.92-1.58-1.24-.13-2.42.73-3.05.73-.63 0-1.6-.71-2.63-.69-1.35.02-2.6.79-3.29 2-1.4 2.43-.36 6.03 1.01 8 .67.97 1.46 2.06 2.5 2.02 1-.04 1.38-.65 2.6-.65 1.21 0 1.55.65 2.61.63 1.08-.02 1.76-.99 2.42-1.96.76-1.12 1.07-2.2 1.09-2.26-.02-.01-2.09-.8-2.11-3.2zM15.1 6.6c.55-.67.92-1.6.82-2.53-.79.03-1.75.53-2.32 1.2-.51.59-.96 1.54-.84 2.45.88.07 1.79-.45 2.34-1.12z"/></svg>
+        <span class="zh">在 App Store 下载</span>
+        <span class="en">Download on the App Store</span>
+      </a>
+    </p>
+
+    <p class="coming">
       <span class="zh">macOS · iPhone · iPad　需要系统 26 或更高</span>
       <span class="en">macOS · iPhone · iPad　Requires OS 26 or later</span>
     </p>
   </section>
 
-  <section class="facts wrap">
-    <div class="fact">
-      <h3><span class="zh">本机运行</span><span class="en">On-device</span></h3>
-      <p><span class="zh">音频不上传，不保存录音。</span><span class="en">No uploads, no recordings.</span></p>
+  <section class="pillars">
+    <div class="pillar">
+      <h2><span class="zh">本机运行</span><span class="en">On-device</span></h2>
+      <p><span class="zh">音频不离开设备，不保存录音。</span><span class="en">Audio never leaves the device.</span></p>
     </div>
-    <div class="fact">
-      <h3><span class="zh">双语字幕</span><span class="en">Bilingual</span></h3>
-      <p><span class="zh">原文与译文同屏，自动跟随。</span><span class="en">Original and translation, auto-following.</span></p>
+    <div class="pillar">
+      <h2><span class="zh">双语同步</span><span class="en">In sync</span></h2>
+      <p><span class="zh">原文与译文并排，自动跟随。</span><span class="en">Original and translation, side by side.</span></p>
     </div>
-    <div class="fact">
-      <h3><span class="zh">可选云端</span><span class="en">Optional cloud</span></h3>
-      <p><span class="zh">需要时填入自己的 API Key。</span><span class="en">Add your own API key if you want.</span></p>
+    <div class="pillar">
+      <h2><span class="zh">可接云端</span><span class="en">Optional cloud</span></h2>
+      <p><span class="zh">需要时，接入你自己的模型。</span><span class="en">Bring your own model when you want.</span></p>
     </div>
   </section>
 
-  <section id="download" class="wrap download">
-    <p class="lede">
-      <span class="zh">通过 App Store 分发，支持 macOS 26 与 iOS / iPadOS 26 及以上。</span>
-      <span class="en">Distributed on the App Store. Requires macOS 26 or iOS / iPadOS 26 and later.</span>
+
+<div class="home-detail">
+    <article class="prose">
+
+    <h2><span class="no">01</span><span class="zh">实时双语字幕</span><span class="en">Live bilingual captions</span></h2>
+    <p>
+      <span class="zh">原文在上、译文在下，按句对齐显示。字幕自动跟随演讲者，你不必手动滚动；想回看前面某句时向上翻，右下角会出现「回到最新」按钮，点一下就回到底部。</span>
+      <span class="en">Original above, translation below, aligned sentence by sentence. Captions follow the speaker so you never scroll by hand; scroll up to reread something and an arrow appears at the bottom right to jump back to the newest line.</span>
     </p>
-    <div class="cta">
-      <a class="btn btn-primary" href="#" aria-disabled="true"><span class="zh">Mac App Store（即将上线）</span><span class="en">Mac App Store (coming soon)</span></a>
-      <a class="btn btn-ghost" href="#" aria-disabled="true"><span class="zh">iPhone / iPad（即将上线）</span><span class="en">iPhone / iPad (coming soon)</span></a>
-    </div>
-  </section>
+    <figure class="figure-sm" aria-hidden="true">
+      <svg viewBox="0 0 520 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="f1" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/>
+          </linearGradient>
+        </defs>
+        <line x1="20" y1="34" x2="300" y2="34" stroke="#E4E9F2" stroke-width="6" stroke-linecap="round"/>
+        <line x1="20" y1="58" x2="420" y2="58" stroke="url(#f1)" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+        <line x1="20" y1="86" x2="240" y2="86" stroke="#EDF1F8" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="470" cy="58" r="14" fill="#F3F6FB"/>
+        <path d="M470 50v14M465 59l5 6 5-6" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </figure>
+
+    <h2><span class="no">02</span><span class="zh">本机语音识别</span><span class="en">On-device speech</span></h2>
+    <p>
+      <span class="zh">使用 Apple 的设备端语音模型转写，音频在内存中处理完即释放，既不上传，也不会生成录音文件。断网时依然可以听课、记笔记。</span>
+      <span class="en">Transcription runs on Apple's on-device speech model. Audio is released from memory as soon as it is processed — never uploaded, never written to a recording file. It keeps working offline.</span>
+    </p>
+
+    <h2><span class="no">03</span><span class="zh">逐字稿与工作区</span><span class="en">Transcripts &amp; workspace</span></h2>
+    <p>
+      <span class="zh">每节课自动存档为一个文件，按日期命名。工作区里可以重命名、拖动排序、建文件夹归档、批量删除，也可以一次导出为 txt（含原文、译文与要点）。macOS 上还能直接在访达中打开文件所在位置。</span>
+      <span class="en">Every session is saved as a dated file. In the workspace you can rename, reorder by dragging, group into folders, delete in bulk, or export to txt with the original text, translation and summaries. On macOS you can reveal a file in Finder.</span>
+    </p>
+    <figure class="figure-sm" aria-hidden="true">
+      <svg viewBox="0 0 520 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="20" y="38" width="140" height="64" rx="12" fill="#F7F9FD" stroke="#E8ECF4"/>
+        <line x1="38" y1="62" x2="110" y2="62" stroke="#DCE3EF" stroke-width="5" stroke-linecap="round"/>
+        <line x1="38" y1="80" x2="86" y2="80" stroke="#EDF1F8" stroke-width="5" stroke-linecap="round"/>
+        <rect x="176" y="26" width="140" height="64" rx="12" fill="#FFFFFF" stroke="#E8ECF4"/>
+        <line x1="194" y1="50" x2="266" y2="50" stroke="#DCE3EF" stroke-width="5" stroke-linecap="round"/>
+        <line x1="194" y1="68" x2="242" y2="68" stroke="#EDF1F8" stroke-width="5" stroke-linecap="round"/>
+        <rect x="332" y="38" width="140" height="64" rx="12" fill="#F7F9FD" stroke="#E8ECF4"/>
+        <line x1="350" y1="62" x2="422" y2="62" stroke="#DCE3EF" stroke-width="5" stroke-linecap="round"/>
+        <line x1="350" y1="80" x2="398" y2="80" stroke="#EDF1F8" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+    </figure>
+
+    <h2><span class="no">04</span><span class="zh">可选云端模型</span><span class="en">Optional cloud models</span></h2>
+    <p>
+      <span class="zh">默认使用系统离线翻译。需要更强的译文时，可以添加自己的模型服务商：内置 30 多家预设（DeepSeek、OpenAI、通义、Gemini、Claude 等），选中厂商后只需填 API Key；也可以接自建中转。哪家能用、延迟多少，各供应商前都有状态灯标出。</span>
+      <span class="en">System offline translation is the default. When you want stronger output, add your own provider: 30+ built-in presets (DeepSeek, OpenAI, Qwen, Gemini, Claude and more) only need an API key, and self-hosted relays work too. A status dot next to each provider shows whether it is reachable.</span>
+    </p>
+
+    <h2><span class="no">05</span><span class="zh">AI 要点与课堂问答</span><span class="en">AI summaries &amp; questions</span></h2>
+    <p>
+      <span class="zh">可以让助手按间隔自动总结要点，也可以随时手动总结；要点会追加到当节课的逐字稿末尾。遇到没听清的地方，直接在助手面板里提问，它会基于这节课的内容回答。</span>
+      <span class="en">Have the assistant summarise at a chosen interval or on demand; each summary is appended to that session's transcript. If you miss something, ask in the assistant panel — it answers from the lecture's own content.</span>
+    </p>
+
+    <h2><span class="no">06</span><span class="zh">隐私设计</span><span class="en">Privacy by design</span></h2>
+    <p>
+      <span class="zh">不注册账号、不埋点、不接第三方统计或崩溃上报 SDK。API Key 存在系统钥匙串（iOS）或仅本 App 可读的沙盒文件（macOS），不会上传给开发者。</span>
+      <span class="en">No accounts, no analytics, no third-party tracking or crash-reporting SDKs. API keys live in the system keychain on iOS or in an app-private sandbox file on macOS — never sent to the developer.</span>
+    </p>
+    <p>
+      <a href="privacy.html"><span class="zh">阅读完整隐私政策 →</span><span class="en">Read the full privacy policy →</span></a>
+    </p>
+
+  </article>
+  </div>
 
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="foot">
     <span>© 2026 Transclase</span>
-    <span>·</span>
     <a href="privacy.html"><span class="zh">隐私政策</span><span class="en">Privacy</span></a>
-    <span>·</span>
     <a href="support.html"><span class="zh">支持</span><span class="en">Support</span></a>
-    <span>·</span>
     <a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a>
   </div>
 </footer>
@@ -133,16 +217,26 @@
 <script>
   (function () {
     var root = document.documentElement;
-    var toggle = document.getElementById("langToggle");
-    function label() { toggle.textContent = root.getAttribute("data-lang") === "zh" ? "EN" : "中文"; }
-    label();
-    toggle.addEventListener("click", function () {
-      var next = root.getAttribute("data-lang") === "zh" ? "en" : "zh";
-      root.setAttribute("data-lang", next);
-      root.setAttribute("lang", next === "zh" ? "zh-Hans" : "en");
-      try { localStorage.setItem("transclase.lang", next); } catch (e) {}
-      label();
+    var buttons = document.querySelectorAll(".lang button");
+
+    function sync() {
+      var lang = root.getAttribute("data-lang");
+      buttons.forEach(function (b) {
+        b.classList.toggle("active", b.getAttribute("data-set") === lang);
+      });
+    }
+
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var next = b.getAttribute("data-set");
+        root.setAttribute("data-lang", next);
+        root.setAttribute("lang", next === "zh" ? "zh-Hans" : "en");
+        try { localStorage.setItem("transclase.lang", next); } catch (e) {}
+        sync();
+      });
     });
+
+    sync();
   })();
 </script>
 

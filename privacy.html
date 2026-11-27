@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy · Transclase</title>
-<meta name="description" content="How Transclase handles audio, transcripts and API keys.">
+<title>隐私政策 · Transclase</title>
+<meta name="description" content="Transclase 隐私政策：不收集数据、音频在本机处理、仅在你配置云端服务商时才发送文字。">
 <link rel="icon" href="img/icon.png">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css?v=12">
 <script>
   (function () {
     var saved = null;
@@ -17,134 +18,185 @@
     document.documentElement.setAttribute("lang", lang === "zh" ? "zh-Hans" : "en");
   })();
 </script>
-<style>
-  .doc { max-width: 760px; padding: 56px 0 80px; }
-  .doc h1 { font-size: clamp(30px, 4vw, 42px); margin: 0 0 10px; letter-spacing: -0.03em; }
-  .doc h2 { font-size: 20px; margin: 40px 0 10px; }
-  .doc h3 { font-size: 15px; margin: 22px 0 6px; }
-  .doc p, .doc li { color: var(--muted); font-size: 15px; }
-  .doc ul { margin: 8px 0 0 20px; padding: 0; }
-  .doc li { margin-bottom: 6px; }
-  .doc code { background: #f3f6fb; border-radius: 5px; padding: 1px 5px; font-size: 13px; }
-</style>
 </head>
 <body>
+<div class="orbs" aria-hidden="true"><span></span><span></span><span></span></div>
 
-<nav>
-  <div class="wrap">
-    <a class="brand" href="index.html"><img src="img/icon.png" alt="Transclase">Transclase</a>
-    <div class="links">
-      <a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a>
-      <a href="support.html"><span class="zh">支持</span><span class="en">Support</span></a>
-      <button class="lang" id="langToggle" type="button">EN</button>
+<header class="nav">
+  <a class="wordmark" href="index.html">
+    <img src="img/icon.png" alt="">
+    <span>Transclase</span>
+  </a>
+  <div class="nav-right">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="zh">中文</button>
+      <button type="button" data-set="en">EN</button>
     </div>
   </div>
-</nav>
+</header>
 
-<main class="wrap doc">
-  <h1><span class="zh">隐私政策</span><span class="en">Privacy Policy</span></h1>
-  <p class="meta">
-    <span class="zh">最后更新：2026 年 11 月 27 日 · 适用于 Transclase 1.13.0 及之后版本</span>
-    <span class="en">Last updated 27 November 2026 · Applies to Transclase 1.13.0 and later</span>
-  </p>
+<main>
+  <section class="page-hero">
+    <p class="eyebrow">
+      <span class="zh">隐私政策</span>
+      <span class="en">Privacy Policy</span>
+    </p>
+    <h1 class="display">
+      <span class="zh">你的数据，留在你的设备。</span>
+      <span class="en">Your data stays on your device.</span>
+    </h1>
+    <p class="lede">
+      <span class="zh">Transclase 不收集任何个人数据。音频在本机处理，逐字稿保存在本机；只有你主动配置云端模型时，文字才会发送到你自己选择的服务商。</span>
+      <span class="en">Transclase collects no personal data. Audio is processed on-device and transcripts stay on your device; text is sent only to a model provider you configured yourself.</span>
+    </p>
+    <p class="updated">
+      <span class="zh">生效日期：2026 年 11 月 28 日 · 版本 1.0 · 适用于 1.13.0 及之后</span>
+      <span class="en">Effective 28 November 2026 · Version 1.0 · Applies to 1.13.0 and later</span>
+    </p>
+  </section>
 
-  <h2><span class="zh">一句话总结</span><span class="en">In one sentence</span></h2>
-  <p>
-    <span class="zh">Transclase 不需要注册，不收集账号信息，不做统计分析，不投放广告。音频只在本机处理；逐字稿、要点和 API Key 都保存在你的设备上。只有你主动配置模型服务商后，识别出的文字才会发送到你自己选择的服务商。</span>
-    <span class="en">Transclase needs no account, collects no account data, runs no analytics and shows no ads. Audio is processed on your device; transcripts, summaries and API keys stay there. Text leaves the device only when you configure a model provider yourself.</span>
-  </p>
+  <article class="prose">
 
-  <h2><span class="zh">1. 处理哪些数据</span><span class="en">1. What is processed</span></h2>
+    <h2><span class="no">01</span><span class="zh">概述</span><span class="en">Overview</span></h2>
+    <p>
+      <span class="zh">本政策说明 Transclase（以下简称“本 App”）如何处理信息，适用于 macOS、iPhone 与 iPad 版本。使用本 App 即表示你同意本政策。若你不同意，请停止使用并卸载本 App。</span>
+      <span class="en">This policy explains how Transclase (“the app”) handles information on macOS, iPhone and iPad. By using the app you agree to this policy; if you do not agree, please stop using it and uninstall.</span>
+    </p>
 
-  <h3><span class="zh">1.1 音频</span><span class="en">1.1 Audio</span></h3>
-  <p>
-    <span class="zh">麦克风采集的音频通过 Apple 的系统语音识别框架在本机处理，用于实时转写。音频不会被 App 上传，也不会被保存成录音文件；处理完即从内存释放。</span>
-    <span class="en">Microphone audio is processed on-device by Apple's speech framework for live transcription. It is never uploaded by the app and never written to a recording file; it is released from memory once processed.</span>
-  </p>
+    <h2><span class="no">02</span><span class="zh">我们是否收集数据</span><span class="en">Do we collect data</span></h2>
+    <p>
+      <span class="zh"><strong>不收集。</strong>本 App 没有账号系统，不接入任何分析、广告或崩溃上报 SDK，开发者无法访问你的音频、字幕、逐字稿、要点或 API Key。App Store 的「App 隐私」标签对应为 <strong>“未收集数据（Data Not Collected）”</strong>。</span>
+      <span class="en"><strong>No.</strong> The app has no account system and bundles no analytics, advertising or crash-reporting SDKs. The developer cannot access your audio, captions, transcripts, summaries or API keys. This corresponds to <strong>“Data Not Collected”</strong> in the App Store privacy label.</span>
+    </p>
 
-  <h3><span class="zh">1.2 逐字稿与要点</span><span class="en">1.2 Transcripts and summaries</span></h3>
-  <p>
-    <span class="zh">转写结果以文本形式保存在 App 的沙盒目录中（每节课一个文件），可以在工作区查看、重命名、移动、导出或删除。这些数据只存在于你的设备上。</span>
-    <span class="en">Transcripts are stored as text files in the app's sandbox, one per session. You can view, rename, move, export or delete them in the workspace. This data exists only on your device.</span>
-  </p>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th><span class="zh">数据类型</span><span class="en">Data type</span></th>
+          <th><span class="zh">是否收集</span><span class="en">Collected</span></th>
+          <th><span class="zh">说明</span><span class="en">Notes</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="zh">音频</span><span class="en">Audio</span></td>
+          <td class="no"><span class="zh">否</span><span class="en">No</span></td>
+          <td><span class="zh">仅在本机内存中处理，不保存录音</span><span class="en">Processed in memory only; no recording is saved</span></td>
+        </tr>
+        <tr>
+          <td><span class="zh">逐字稿与要点</span><span class="en">Transcripts &amp; summaries</span></td>
+          <td class="no"><span class="zh">否</span><span class="en">No</span></td>
+          <td><span class="zh">保存在你的设备沙盒内</span><span class="en">Stored in the app sandbox on your device</span></td>
+        </tr>
+        <tr>
+          <td><span class="zh">API Key</span><span class="en">API keys</span></td>
+          <td class="no"><span class="zh">否</span><span class="en">No</span></td>
+          <td><span class="zh">存于系统钥匙串 / 沙盒文件</span><span class="en">System keychain or sandbox file</span></td>
+        </tr>
+        <tr>
+          <td><span class="zh">标识符、位置、使用数据</span><span class="en">Identifiers, location, usage</span></td>
+          <td class="no"><span class="zh">否</span><span class="en">No</span></td>
+          <td><span class="zh">无统计与追踪</span><span class="en">No analytics or tracking</span></td>
+        </tr>
+      </tbody>
+    </table>
 
-  <h3><span class="zh">1.3 翻译与 AI 助手</span><span class="en">1.3 Translation and the assistant</span></h3>
-  <p>
-    <span class="zh">默认使用 Apple 的设备端翻译，文字不离开设备。只有你在设置中添加并选中了某个模型服务商时，识别出的文字与你的 API Key 才会发送到该服务商的接口地址；AI 要点总结与课堂问答同理，发送内容为相关逐字稿片段与你输入的问题。</span>
-    <span class="en">By default Apple's on-device translation is used and text never leaves the device. Only when you add and select a model provider does recognised text (and your API key) go to that provider's endpoint. AI summaries and Q&amp;A behave the same way, sending the relevant transcript excerpts and your question.</span>
-  </p>
-  <p>
-    <span class="zh">这些请求由你的设备直接发往服务商，不经过开发者服务器；开发者无法看到这些内容。各服务商如何使用数据，取决于你与其之间的条款。</span>
-    <span class="en">These requests go from your device straight to the provider, not through any developer server — the developer cannot see them. How a provider handles the data is governed by your agreement with it.</span>
-  </p>
+    <h2><span class="no">03</span><span class="zh">本机处理的内容</span><span class="en">Processed on your device</span></h2>
 
-  <h3><span class="zh">1.4 API Key</span><span class="en">1.4 API keys</span></h3>
-  <p>
-    <span class="zh">API Key 保存在设备本地（iOS 使用系统钥匙串，macOS 使用仅本 App 可读的沙盒文件），不会上传给开发者，仅在向你自己配置的服务商发起请求时作为凭证使用。</span>
-    <span class="en">API keys are stored locally — in the system keychain on iOS, and in a sandbox file readable only by this app on macOS. They are never sent to the developer and are used solely as credentials for the provider you configured.</span>
-  </p>
+    <h3><span class="zh">音频</span><span class="en">Audio</span></h3>
+    <p>
+      <span class="zh">麦克风音频经 Apple 的设备端语音框架（SpeechAnalyzer / SpeechTranscriber）在本机转写，处理完即从内存释放。音频不会被上传，也不会写入录音文件。</span>
+      <span class="en">Microphone audio is transcribed on-device by Apple's speech frameworks and released from memory afterwards. It is never uploaded and never written to a recording file.</span>
+    </p>
 
-  <h3><span class="zh">1.5 我们不收集</span><span class="en">1.5 What we never collect</span></h3>
-  <p>
-    <span class="zh">开发者不收集、不存储、也无法读取你的音频、逐字稿、翻译结果、要点、API Key、设备标识符、位置信息或使用行为。App 内没有账号体系，也没有埋点与崩溃上报 SDK。</span>
-    <span class="en">The developer does not collect, store or have access to your audio, transcripts, translations, summaries, API keys, device identifiers, location or usage behaviour. There is no account system and no analytics or crash-reporting SDK.</span>
-  </p>
+    <h3><span class="zh">逐字稿与要点</span><span class="en">Transcripts and summaries</span></h3>
+    <p>
+      <span class="zh">转写结果以文本保存在 App 沙盒，每节课一个文件。你可以在工作区查看、重命名、移动、导出或删除，也可随时整份导出为 txt。</span>
+      <span class="en">Transcripts are saved as text files in the app sandbox, one per session. You can view, rename, move, export or delete them at any time, and export everything as txt.</span>
+    </p>
 
-  <h2><span class="zh">2. 网络访问</span><span class="en">2. Network access</span></h2>
-  <ul>
-    <li><span class="zh">你配置了模型服务商并选择使用它时；</span><span class="en">when you have configured a model provider and chosen to use it;</span></li>
-    <li><span class="zh">下载或更新系统语音模型与翻译语言包时（由系统框架完成，请求发往 Apple）；</span><span class="en">when system speech models or translation packs are downloaded or updated (handled by Apple's frameworks);</span></li>
-    <li><span class="zh">你主动点击「测试 API 连接」时，会向对应服务商发送一次模型列表请求。</span><span class="en">when you tap “Test API connection”, which sends one model-list request to that provider.</span></li>
-  </ul>
-  <p>
-    <span class="zh">如果把服务商地址配置为局域网设备，系统会请求「本地网络」权限；拒绝后这类地址无法连接，但不影响离线翻译与其他功能。</span>
-    <span class="en">If a provider address points to a device on your local network, iOS asks for Local Network permission. Declining only blocks such addresses; offline translation and everything else still work.</span>
-  </p>
+    <h3><span class="zh">API Key</span><span class="en">API keys</span></h3>
+    <p>
+      <span class="zh">你填写的模型 API Key 保存在设备本地：iOS 使用系统钥匙串（Keychain），macOS 使用仅本 App 可读的沙盒文件（权限 0600）。Key 不会上传给开发者，仅在请求你自己配置的服务商时作为凭证使用。</span>
+      <span class="en">Model API keys are stored locally: in the system keychain on iOS, and in an app-private sandbox file (mode 0600) on macOS. Keys are never sent to the developer and are used only as credentials for the provider you configured.</span>
+    </p>
 
-  <h2><span class="zh">3. 保留与删除</span><span class="en">3. Retention and deletion</span></h2>
-  <p>
-    <span class="zh">单节课可在工作区删除；卸载 App 会连同沙盒内的所有文件一起移除；API Key 在设置中清空输入框即可删除。因为开发者不持有任何副本，卸载即彻底清除。</span>
-    <span class="en">Delete a single session from the workspace, or uninstall the app to remove everything in its sandbox. Clear the field in Settings to delete an API key. The developer holds no copies, so uninstalling removes all data entirely.</span>
-  </p>
+    <h2><span class="no">04</span><span class="zh">可选的第三方服务</span><span class="en">Optional third-party services</span></h2>
+    <p>
+      <span class="zh">默认情况下，翻译使用 Apple 的设备端翻译框架，文字不离开设备。若你在设置中添加并选中了某个模型服务商，识别出的文字（以及你的 API Key）会由设备直接发送到该服务商的接口。开发者不参与该请求，也无法看到内容。</span>
+      <span class="en">By default, translation uses Apple's on-device framework and text never leaves the device. If you add and select a model provider, recognised text (and your API key) is sent from your device directly to that provider. The developer is not involved in that request and cannot see its content.</span>
+    </p>
+    <p>
+      <span class="zh">这些服务商由你自行选择与授权（例如 DeepSeek、OpenAI、Google Gemini、Anthropic、阿里云通义、智谱等，或你自建的中转服务）。它们对数据的处理受各自隐私政策约束，请在使用前查阅。本 App 不包含上述服务商的任何 SDK，只有标准的 HTTPS 请求。</span>
+      <span class="en">You choose and authorise these providers yourself (for example DeepSeek, OpenAI, Google Gemini, Anthropic, Alibaba Qwen, Zhipu, or your own relay). Their handling of data is governed by their own privacy policies — please review them. The app embeds none of their SDKs; it only makes standard HTTPS requests.</span>
+    </p>
+    <p>
+      <span class="zh"><strong>我们不会出售、出租或交易你的任何信息。</strong></span>
+      <span class="en"><strong>We never sell, rent or trade any of your information.</strong></span>
+    </p>
 
-  <h2><span class="zh">4. 你的权利</span><span class="en">4. Your rights</span></h2>
-  <p>
-    <span class="zh">由于不涉及服务器端数据处理，GDPR 等法规下的访问、更正、删除与可携带权利，都可以通过 App 内的导出与删除功能直接行使。如有疑问可邮件联系开发者，我们会在 7 个工作日内回复。</span>
-    <span class="en">Because no data is processed on a server, GDPR rights of access, rectification, erasure and portability can be exercised directly through the app's export and delete features. For questions, email the developer — replies within 7 business days.</span>
-  </p>
+    <h2><span class="no">05</span><span class="zh">安全</span><span class="en">Security</span></h2>
+    <p>
+      <span class="zh">所有网络请求使用 HTTPS 加密传输。数据保存在 iOS / macOS 的应用沙盒内，其他 App 无法读取；API Key 额外受系统钥匙串保护。请注意：没有任何存储方式能保证绝对安全，但本 App 的设计原则是“数据不离开设备”，从而尽量减少风险面。</span>
+      <span class="en">All network requests use HTTPS. Data lives inside the iOS/macOS app sandbox, inaccessible to other apps, and API keys are additionally protected by the system keychain. No storage is perfectly secure, but the app's design principle — keep data on the device — keeps the attack surface small.</span>
+    </p>
 
-  <h2><span class="zh">5. 录音与法律提示</span><span class="en">5. Recording and the law</span></h2>
-  <p>
-    <span class="zh">不同国家和地区对录音、转写课堂内容有不同规定，部分学校也有自己的课堂记录政策。请在录音前确认所在地与学校的要求并取得必要许可。App 不会在他人不知情的情况下上传或公开任何内容。</span>
-    <span class="en">Recording and transcribing a lecture is regulated differently across countries, and many institutions have their own policies. Please check the rules that apply to you and obtain any consent required. The app never uploads or publishes anything without your action.</span>
-  </p>
+    <h2><span class="no">06</span><span class="zh">数据保留与删除</span><span class="en">Retention and deletion</span></h2>
+    <ul>
+      <li><span class="zh"><strong>单节课</strong>：在工作区长按文件 → 删除。</span><span class="en"><strong>A single session:</strong> delete it from the workspace.</span></li>
+      <li><span class="zh"><strong>全部数据</strong>：卸载 App，沙盒内所有文件随之移除。</span><span class="en"><strong>Everything:</strong> uninstall the app and its sandbox is removed.</span></li>
+      <li><span class="zh"><strong>API Key</strong>：在设置中清空该字段，或删除对应服务商。</span><span class="en"><strong>API keys:</strong> clear the field in Settings, or delete the provider.</span></li>
+    </ul>
+    <p>
+      <span class="zh">由于开发者不持有任何副本，删除只能由你在设备上完成；卸载即彻底清除，无需另行申请。</span>
+      <span class="en">Because the developer holds no copies, deletion happens on your device; uninstalling removes everything with no further request needed.</span>
+    </p>
 
-  <h2><span class="zh">6. 儿童隐私</span><span class="en">6. Children</span></h2>
-  <p>
-    <span class="zh">Transclase 不是面向儿童设计的产品，开发者不会有意收集儿童的个人信息。</span>
-    <span class="en">Transclase is not designed for children, and the developer does not knowingly collect personal information from children.</span>
-  </p>
+    <h2><span class="no">07</span><span class="zh">你的权利</span><span class="en">Your rights</span></h2>
+    <p>
+      <span class="zh">由于本 App 不在服务器端处理个人数据，GDPR（欧盟）、UK GDPR、CCPA/CPRA（加州）等法规赋予的访问、更正、删除、限制处理与可携带权利，均可通过 App 内的查看、导出与删除功能直接行使。</span>
+      <span class="en">Because no personal data is processed on a server, the rights granted by the GDPR (EU), UK GDPR and CCPA/CPRA (California) — access, correction, deletion, restriction and portability — can be exercised directly through the app's view, export and delete features.</span>
+    </p>
+    <p>
+      <span class="zh">若你仍希望提出请求或有疑问，可邮件联系开发者，我们会在 7 个工作日内答复。我们不会因你行使隐私权而区别对待你。</span>
+      <span class="en">If you still wish to make a request or have questions, email the developer — we reply within 7 business days. We will not discriminate against you for exercising your privacy rights.</span>
+    </p>
 
-  <h2><span class="zh">7. 政策更新</span><span class="en">7. Changes</span></h2>
-  <p>
-    <span class="zh">当功能或数据处理方式发生实质变化时，本页面会同步更新并修改顶部日期。</span>
-    <span class="en">If features or data handling change materially, this page is updated and the date above revised.</span>
-  </p>
+    <h2><span class="no">08</span><span class="zh">儿童隐私</span><span class="en">Children's privacy</span></h2>
+    <p>
+      <span class="zh">本 App 不是面向 13 岁以下儿童设计的产品，开发者不会有意收集儿童的个人信息（实际上不收集任何人的个人信息）。若你是未成年学生，请在监护人或学校指导下使用。</span>
+      <span class="en">The app is not directed to children under 13, and the developer does not knowingly collect personal information from children (in fact, from anyone). If you are a minor, please use it with guidance from a parent, guardian or teacher.</span>
+    </p>
 
-  <h2><span class="zh">8. 联系</span><span class="en">8. Contact</span></h2>
-  <p>
-    <a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a>
-  </p>
+    <h2><span class="no">09</span><span class="zh">录音与合规提示</span><span class="en">Recording and compliance</span></h2>
+    <p>
+      <span class="zh">不同国家和地区对录音、转写课堂内容有不同规定，部分学校也有自己的课堂记录政策。请在开始前确认所在地与学校的要求，并在必要时取得许可。本 App 不会在他人不知情的情况下上传或公开任何内容。</span>
+      <span class="en">Recording and transcribing a lecture is regulated differently across countries, and many institutions have their own policies. Check the requirements that apply to you and obtain consent where needed. The app never uploads or publishes anything without your action.</span>
+    </p>
+
+    <h2><span class="no">10</span><span class="zh">政策更新</span><span class="en">Changes to this policy</span></h2>
+    <p>
+      <span class="zh">功能或数据处理方式发生实质变化时，本页会同步更新并修改顶部的生效日期与版本号；重大变更会在 App 更新说明中提示。继续使用即视为接受更新后的政策。</span>
+      <span class="en">If features or data handling change materially, this page is updated along with the effective date and version above; significant changes are noted in the app's release notes. Continued use means you accept the updated policy.</span>
+    </p>
+
+    <h2><span class="no">11</span><span class="zh">联系我们</span><span class="en">Contact us</span></h2>
+    <p>
+      <span class="zh">对本政策或数据处理有任何疑问，欢迎邮件联系开发者。通常 1–2 个工作日内回复。</span>
+      <span class="en">For any question about this policy or data handling, email the developer. Replies usually within 1–2 business days.</span>
+    </p>
+    <div class="contact-block">
+      <p style="margin:0"><a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a></p>
+    </div>
+
+  </article>
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="foot">
     <span>© 2026 Transclase</span>
-    <span>·</span>
     <a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a>
-    <span>·</span>
     <a href="support.html"><span class="zh">支持</span><span class="en">Support</span></a>
-    <span>·</span>
     <a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a>
   </div>
 </footer>
@@ -152,16 +204,23 @@
 <script>
   (function () {
     var root = document.documentElement;
-    var toggle = document.getElementById("langToggle");
-    function label() { toggle.textContent = root.getAttribute("data-lang") === "zh" ? "EN" : "中文"; }
-    label();
-    toggle.addEventListener("click", function () {
-      var next = root.getAttribute("data-lang") === "zh" ? "en" : "zh";
-      root.setAttribute("data-lang", next);
-      root.setAttribute("lang", next === "zh" ? "zh-Hans" : "en");
-      try { localStorage.setItem("transclase.lang", next); } catch (e) {}
-      label();
+    var buttons = document.querySelectorAll(".lang button");
+    function sync() {
+      var lang = root.getAttribute("data-lang");
+      buttons.forEach(function (b) {
+        b.classList.toggle("active", b.getAttribute("data-set") === lang);
+      });
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var next = b.getAttribute("data-set");
+        root.setAttribute("data-lang", next);
+        root.setAttribute("lang", next === "zh" ? "zh-Hans" : "en");
+        try { localStorage.setItem("transclase.lang", next); } catch (e) {}
+        sync();
+      });
     });
+    sync();
   })();
 </script>
 
