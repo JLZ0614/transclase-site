@@ -9,7 +9,6 @@
 <link rel="apple-touch-icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
 <script>
-  // Language follows the system; a manual choice is remembered.
   (function () {
     var saved = null;
     try { saved = localStorage.getItem("transclase.lang"); } catch (e) {}
@@ -26,10 +25,8 @@
   <div class="wrap">
     <a class="brand" href="#top"><img src="img/icon.png" alt="Transclase">Transclase</a>
     <div class="links">
-      <a href="#features" class="hide-sm"><span class="zh">功能</span><span class="en">Features</span></a>
-      <a href="#how" class="hide-sm"><span class="zh">使用</span><span class="en">How it works</span></a>
-      <a href="#privacy" class="hide-sm"><span class="zh">隐私</span><span class="en">Privacy</span></a>
-      <a href="#download"><span class="zh">下载</span><span class="en">Download</span></a>
+      <a href="privacy.html"><span class="zh">隐私</span><span class="en">Privacy</span></a>
+      <a href="support.html"><span class="zh">支持</span><span class="en">Support</span></a>
       <button class="lang" id="langToggle" type="button">EN</button>
     </div>
   </div>
@@ -38,164 +35,85 @@
 <main id="top">
 
   <section class="hero wrap">
-    <div>
-      <img class="hero-logo" src="img/icon.png" alt="Transclase">
-      <h1>Transclase</h1>
-      <p class="zh">课堂实时翻译。语音识别与翻译都在你的设备上完成，音频不离开本机。</p>
-      <p class="en">Live translation for lectures. Speech recognition and translation run on your device — the audio never leaves it.</p>
-      <div class="cta">
-        <a class="btn btn-primary" href="#download"><span class="zh">获取 App</span><span class="en">Get the app</span></a>
-        <a class="btn btn-ghost" href="#features"><span class="zh">了解功能</span><span class="en">See features</span></a>
-      </div>
-      <p class="meta">
-        <span class="zh">macOS · iPhone · iPad　需要系统 26 或更高</span>
-        <span class="en">macOS · iPhone · iPad　Requires OS 26 or later</span>
-      </p>
-    </div>
+    <img class="hero-logo" src="img/icon.png" alt="Transclase">
+    <h1>Transclase</h1>
+    <p class="tagline">
+      <span class="zh">课堂实时翻译，音频不出设备。</span>
+      <span class="en">Live lecture translation. Audio never leaves your device.</span>
+    </p>
 
-    <svg class="art" viewBox="0 0 560 460" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Transclase illustration">
+    <svg class="art" viewBox="0 0 460 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Transclase">
       <defs>
         <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0" stop-color="#67E8F9"/>
           <stop offset="1" stop-color="#2563EB"/>
         </linearGradient>
-        <linearGradient id="brandSoft" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#67E8F9" stop-opacity="0.55"/>
-          <stop offset="1" stop-color="#7C3AED" stop-opacity="0.35"/>
+        <linearGradient id="haze" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#67E8F9" stop-opacity="0.45"/>
+          <stop offset="1" stop-color="#7C3AED" stop-opacity="0.3"/>
         </linearGradient>
-        <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
-          <feGaussianBlur stdDeviation="26"/>
+        <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="22"/>
         </filter>
         <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
-          <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#1B3A78" flood-opacity="0.12"/>
+          <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#1B3A78" flood-opacity="0.10"/>
         </filter>
       </defs>
 
-      <!-- soft colour wash -->
-      <circle cx="150" cy="120" r="110" fill="url(#brandSoft)" filter="url(#blur)"/>
-      <circle cx="430" cy="330" r="120" fill="url(#brandSoft)" filter="url(#blur)"/>
+      <circle cx="128" cy="96" r="86" fill="url(#haze)" filter="url(#blur)"/>
+      <circle cx="336" cy="212" r="92" fill="url(#haze)" filter="url(#blur)"/>
 
-      <!-- glass tile with the brand mark -->
       <g filter="url(#soft)">
-        <rect x="196" y="88" width="168" height="168" rx="44" fill="#FFFFFF" stroke="#E8ECF4"/>
+        <rect x="172" y="44" width="120" height="120" rx="32" fill="#fff" stroke="#E8ECF4"/>
       </g>
-      <rect x="250" y="150" width="18" height="44" rx="9" fill="url(#brand)"/>
-      <rect x="278" y="134" width="18" height="76" rx="9" fill="url(#brand)"/>
-      <rect x="306" y="158" width="18" height="28" rx="9" fill="url(#brand)"/>
+      <rect x="210" y="88" width="13" height="32" rx="6.5" fill="url(#brand)"/>
+      <rect x="231" y="76" width="13" height="56" rx="6.5" fill="url(#brand)"/>
+      <rect x="252" y="94" width="13" height="20" rx="6.5" fill="url(#brand)"/>
 
-      <!-- caption lines: original + translation -->
       <g filter="url(#soft)">
-        <rect x="96" y="292" width="368" height="96" rx="26" fill="#FFFFFF" stroke="#E8ECF4"/>
+        <rect x="84" y="188" width="292" height="76" rx="22" fill="#fff" stroke="#E8ECF4"/>
       </g>
-      <rect x="124" y="318" width="252" height="10" rx="5" fill="#E3E8F2"/>
-      <rect x="124" y="340" width="300" height="14" rx="7" fill="url(#brand)" opacity="0.9"/>
-      <rect x="124" y="364" width="184" height="10" rx="5" fill="#EDF1F8"/>
+      <rect x="108" y="210" width="188" height="8" rx="4" fill="#E6EBF4"/>
+      <rect x="108" y="228" width="234" height="11" rx="5.5" fill="url(#brand)" opacity="0.9"/>
+      <rect x="108" y="247" width="132" height="8" rx="4" fill="#EEF2F9"/>
 
-      <!-- small floating accents -->
-      <circle cx="452" cy="184" r="7" fill="url(#brand)" opacity="0.85"/>
-      <circle cx="120" cy="236" r="5" fill="#2563EB" opacity="0.35"/>
-      <circle cx="404" cy="252" r="4" fill="#67E8F9" opacity="0.9"/>
+      <circle cx="352" cy="128" r="5" fill="url(#brand)" opacity="0.8"/>
+      <circle cx="104" cy="160" r="3.5" fill="#2563EB" opacity="0.3"/>
     </svg>
-  </section>
 
-  <section id="features" class="wrap">
-    <h2><span class="zh">三件事，做到刚好</span><span class="en">Three things, done well</span></h2>
-    <p class="lede">
-      <span class="zh">不堆功能，只把课堂翻译这件事做扎实。</span>
-      <span class="en">No feature bloat — just solid live translation for lectures.</span>
+    <div class="cta">
+      <a class="btn btn-primary" href="#download"><span class="zh">获取 App</span><span class="en">Get the app</span></a>
+    </div>
+    <p class="meta">
+      <span class="zh">macOS · iPhone · iPad　需要系统 26 或更高</span>
+      <span class="en">macOS · iPhone · iPad　Requires OS 26 or later</span>
     </p>
-    <div class="grid">
-      <div class="card">
-        <div class="dot"></div>
-        <h3><span class="zh">本机识别</span><span class="en">On-device recognition</span></h3>
-        <p>
-          <span class="zh">使用 Apple 设备端语音模型转写，音频不上传，也不会保存成录音文件。</span>
-          <span class="en">Uses Apple's on-device speech model. Audio is never uploaded or saved as a recording.</span>
-        </p>
-      </div>
-      <div class="card">
-        <div class="dot"></div>
-        <h3><span class="zh">双语字幕</span><span class="en">Bilingual captions</span></h3>
-        <p>
-          <span class="zh">原文与译文同屏对照，自动跟随最新一句，也能随时向上翻看并回到最新。</span>
-          <span class="en">Original and translation side by side, following the speaker automatically — scroll back any time and return with one tap.</span>
-        </p>
-      </div>
-      <div class="card">
-        <div class="dot"></div>
-        <h3><span class="zh">可选云端</span><span class="en">Optional cloud</span></h3>
-        <p>
-          <span class="zh">需要更强翻译或 AI 要点总结时，填入自己的模型服务商与 API Key 即可。</span>
-          <span class="en">For stronger translation or AI summaries, add your own model provider and API key.</span>
-        </p>
-      </div>
+  </section>
+
+  <section class="facts wrap">
+    <div class="fact">
+      <h3><span class="zh">本机运行</span><span class="en">On-device</span></h3>
+      <p><span class="zh">音频不上传，不保存录音。</span><span class="en">No uploads, no recordings.</span></p>
+    </div>
+    <div class="fact">
+      <h3><span class="zh">双语字幕</span><span class="en">Bilingual</span></h3>
+      <p><span class="zh">原文与译文同屏，自动跟随。</span><span class="en">Original and translation, auto-following.</span></p>
+    </div>
+    <div class="fact">
+      <h3><span class="zh">可选云端</span><span class="en">Optional cloud</span></h3>
+      <p><span class="zh">需要时填入自己的 API Key。</span><span class="en">Add your own API key if you want.</span></p>
     </div>
   </section>
 
-  <section id="how" class="wrap">
-    <h2><span class="zh">怎么用</span><span class="en">How it works</span></h2>
-    <p class="lede">
-      <span class="zh">三步开始，不需要注册账号。</span>
-      <span class="en">Three steps. No account required.</span>
-    </p>
-    <div class="steps">
-      <div class="step">
-        <div>
-          <h3><span class="zh">选好语言</span><span class="en">Pick your languages</span></h3>
-          <p>
-            <span class="zh">在设置里选择识别语言与目标语言，首次使用会下载对应的语言包。</span>
-            <span class="en">Choose the spoken language and the target language; packs download on first use.</span>
-          </p>
-        </div>
-      </div>
-      <div class="step">
-        <div>
-          <h3><span class="zh">开始听课</span><span class="en">Start the lecture</span></h3>
-          <p>
-            <span class="zh">点「开始听课」，字幕实时出现；只想记笔记时用「语音笔记」，不翻译。</span>
-            <span class="en">Tap Start. For notes only, use Voice Notes — it transcribes without translating.</span>
-          </p>
-        </div>
-      </div>
-      <div class="step">
-        <div>
-          <h3><span class="zh">整理与导出</span><span class="en">Review and export</span></h3>
-          <p>
-            <span class="zh">逐字稿自动存档，可重命名、分文件夹、批量删除，或导出为 txt。</span>
-            <span class="en">Transcripts are saved locally: rename, organise into folders, delete in bulk, or export as txt.</span>
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="privacy" class="wrap">
-    <h2><span class="zh">隐私</span><span class="en">Privacy</span></h2>
-    <div class="note">
-      <p>
-        <span class="zh">不注册、不追踪、不含第三方统计 SDK。音频只在本机内存中处理；逐字稿与 API Key 都保存在你的设备上。只有你主动配置模型服务商后，识别出的文字才会发送到你选择的服务商。</span>
-        <span class="en">No sign-up, no tracking, no third-party analytics. Audio is processed in memory only; transcripts and API keys stay on your device. Text leaves the device only when you configure a model provider yourself.</span>
-      </p>
-      <p style="margin-top:14px">
-        <a href="privacy.html"><span class="zh">阅读完整隐私政策 →</span><span class="en">Read the full privacy policy →</span></a>
-      </p>
-    </div>
-  </section>
-
-  <section id="download" class="wrap">
-    <h2><span class="zh">下载</span><span class="en">Download</span></h2>
+  <section id="download" class="wrap download">
     <p class="lede">
       <span class="zh">通过 App Store 分发，支持 macOS 26 与 iOS / iPadOS 26 及以上。</span>
       <span class="en">Distributed on the App Store. Requires macOS 26 or iOS / iPadOS 26 and later.</span>
     </p>
-    <div class="dl">
+    <div class="cta">
       <a class="btn btn-primary" href="#" aria-disabled="true"><span class="zh">Mac App Store（即将上线）</span><span class="en">Mac App Store (coming soon)</span></a>
       <a class="btn btn-ghost" href="#" aria-disabled="true"><span class="zh">iPhone / iPad（即将上线）</span><span class="en">iPhone / iPad (coming soon)</span></a>
     </div>
-    <p class="meta">
-      <span class="zh">上架后此处会更新为商店链接。</span>
-      <span class="en">Store links will replace these buttons at launch.</span>
-    </p>
   </section>
 
 </main>
@@ -216,12 +134,8 @@
   (function () {
     var root = document.documentElement;
     var toggle = document.getElementById("langToggle");
-
-    function label() {
-      toggle.textContent = root.getAttribute("data-lang") === "zh" ? "EN" : "中文";
-    }
+    function label() { toggle.textContent = root.getAttribute("data-lang") === "zh" ? "EN" : "中文"; }
     label();
-
     toggle.addEventListener("click", function () {
       var next = root.getAttribute("data-lang") === "zh" ? "en" : "zh";
       root.setAttribute("data-lang", next);
