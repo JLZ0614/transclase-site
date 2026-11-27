@@ -94,6 +94,15 @@ nav .wrap {
 
 .lang:hover { border-color: #cfd6e4; }
 
+.hero-logo {
+  width: 84px;
+  height: 84px;
+  border-radius: 21px;
+  display: block;
+  margin-bottom: 22px;
+  box-shadow: 0 14px 34px rgba(27, 58, 120, .18);
+}
+
 /* Hero */
 .hero {
   display: grid;
