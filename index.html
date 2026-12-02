@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Transclase — Never miss a word</title>
 <meta name="description" content="Transclase 课堂实时翻译：语音识别与翻译在本机完成，双语字幕与演讲者同步。">
-<link rel="icon" href="img/icon.png">
-<link rel="apple-touch-icon" href="img/icon.png">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=21">
 <script>
   (function () {
     var saved = null;
@@ -25,7 +25,7 @@
 
 <header class="nav">
   <a class="wordmark" href="#top">
-    <img src="img/icon.png" alt="">
+    <img src="img/icon-64.png" alt="" width="26" height="26" decoding="async">
     <span>Transclase</span>
   </a>
   <div class="nav-right">
@@ -55,48 +55,28 @@
     </p>
 
     <div class="figure" aria-hidden="true">
-      <svg viewBox="0 0 720 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <svg viewBox="30 62 560 120" fill="none" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
             <stop offset="0" stop-color="#67E8F9"/>
             <stop offset="0.55" stop-color="#2563EB"/>
             <stop offset="1" stop-color="#7C3AED"/>
           </linearGradient>
-          <radialGradient id="glow" cx="0.36" cy="0.5" r="0.6">
-            <stop offset="0" stop-color="#67E8F9" stop-opacity="0.20"/>
-            <stop offset="0.5" stop-color="#2563EB" stop-opacity="0.08"/>
-            <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
-          </radialGradient>
-          <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stop-color="#2563EB"/>
-            <stop offset="1" stop-color="#7C3AED"/>
-          </linearGradient>
         </defs>
 
-        <rect x="0" y="0" width="720" height="220" fill="url(#glow)"/>
-
-        <!-- original language line -->
-        <line x1="28" y1="78" x2="560" y2="78" stroke="#E4E9F2" stroke-width="1.5"/>
-
-        <!-- translation line with a gradient accent -->
-        <line x1="28" y1="118" x2="692" y2="118" stroke="url(#hair)" stroke-width="1.75" opacity="0.85"/>
-
-        <!-- the voice: an oscillating line that settles into speech -->
-        <path d="M44 132
-                 C 62 132, 66 104, 84 104
-                 C 102 104, 106 150, 124 150
-                 C 142 150, 146 88, 164 88
-                 C 182 88, 186 160, 204 160
-                 C 222 160, 226 96, 244 96
-                 C 262 96, 266 140, 284 140
-                 C 302 140, 306 116, 322 118
-                 C 366 118, 420 118, 560 118"
-              stroke="url(#wave)" stroke-width="2.25" stroke-linecap="round"/>
-
-        <!-- a few drifting particles -->
-        <circle cx="300" cy="56" r="2.6" fill="#67E8F9"/>
-        <circle cx="392" cy="66" r="1.8" fill="#2563EB" opacity="0.55"/>
-        <circle cx="512" cy="54" r="2.2" fill="#7C3AED" opacity="0.5"/>
+        <path stroke="url(#wave)" stroke-width="2.5" stroke-linecap="round" fill="none">
+          <animate attributeName="d"
+            dur="10s"
+            repeatCount="indefinite"
+            calcMode="spline"
+            keyTimes="0;0.25;0.5;0.75;1"
+            keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"
+            values="M44 132 C 62 132, 66 104, 84 104 C 102 104, 106 150, 124 150 C 142 150, 146 88, 164 88 C 182 88, 186 160, 204 160 C 222 160, 226 96, 244 96 C 262 96, 266 140, 284 140 C 302 140, 306 116, 322 118 C 366 118, 420 118, 560 118;
+                    M44 129 C 62 129, 66 108, 84 108 C 102 108, 106 142, 124 142 C 142 142, 146 96, 164 96 C 182 96, 186 150, 204 150 C 222 150, 226 102, 244 102 C 262 102, 266 135, 284 135 C 302 135, 306 117, 322 118 C 366 118, 420 118, 560 118;
+                    M44 134 C 62 134, 66 102, 84 102 C 102 102, 106 155, 124 155 C 142 155, 146 84, 164 84 C 182 84, 186 166, 204 166 C 222 166, 226 93, 244 93 C 262 93, 266 143, 284 143 C 302 143, 306 116, 322 118 C 366 118, 420 118, 560 118;
+                    M44 129 C 62 129, 66 108, 84 108 C 102 108, 106 142, 124 142 C 142 142, 146 96, 164 96 C 182 96, 186 150, 204 150 C 222 150, 226 102, 244 102 C 262 102, 266 135, 284 135 C 302 135, 306 117, 322 118 C 366 118, 420 118, 560 118;
+                    M44 132 C 62 132, 66 104, 84 104 C 102 104, 106 150, 124 150 C 142 150, 146 88, 164 88 C 182 88, 186 160, 204 160 C 222 160, 226 96, 244 96 C 262 96, 266 140, 284 140 C 302 140, 306 116, 322 118 C 366 118, 420 118, 560 118"/>
+        </path>
       </svg>
     </div>
 
@@ -134,25 +114,29 @@
 <div class="home-detail">
     <article class="prose">
 
-    <h2><span class="no">01</span><span class="zh">实时双语字幕</span><span class="en">Live bilingual captions</span></h2>
-    <p>
-      <span class="zh">原文在上、译文在下，按句对齐显示。字幕自动跟随演讲者，你不必手动滚动；想回看前面某句时向上翻，右下角会出现「回到最新」按钮，点一下就回到底部。</span>
-      <span class="en">Original above, translation below, aligned sentence by sentence. Captions follow the speaker so you never scroll by hand; scroll up to reread something and an arrow appears at the bottom right to jump back to the newest line.</span>
-    </p>
-    <figure class="figure-sm" aria-hidden="true">
-      <svg viewBox="0 0 520 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="f1" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/>
-          </linearGradient>
-        </defs>
-        <line x1="20" y1="34" x2="300" y2="34" stroke="#E4E9F2" stroke-width="6" stroke-linecap="round"/>
-        <line x1="20" y1="58" x2="420" y2="58" stroke="url(#f1)" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
-        <line x1="20" y1="86" x2="240" y2="86" stroke="#EDF1F8" stroke-width="6" stroke-linecap="round"/>
-        <circle cx="470" cy="58" r="14" fill="#F3F6FB"/>
-        <path d="M470 50v14M465 59l5 6 5-6" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </figure>
+    <div class="feature">
+      <div class="feature-copy">
+        <h2><span class="no">01</span><span class="zh">实时双语字幕</span><span class="en">Live bilingual captions</span></h2>
+        <p>
+          <span class="zh">原文在上、译文在下，按句对齐显示。字幕自动跟随演讲者，你不必手动滚动；想回看前面某句时向上翻，右下角会出现「回到最新」按钮，点一下就回到底部。</span>
+          <span class="en">Original above, translation below, aligned sentence by sentence. Captions follow the speaker so you never scroll by hand; scroll up to reread something and an arrow appears at the bottom right to jump back to the newest line.</span>
+        </p>
+      </div>
+      <figure class="figure-sm" aria-hidden="true">
+        <svg viewBox="0 0 520 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="f1" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/>
+            </linearGradient>
+          </defs>
+          <line x1="20" y1="34" x2="300" y2="34" stroke="#E4E9F2" stroke-width="6" stroke-linecap="round"/>
+          <line x1="20" y1="58" x2="420" y2="58" stroke="url(#f1)" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+          <line x1="20" y1="86" x2="240" y2="86" stroke="#EDF1F8" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="470" cy="58" r="14" fill="#F3F6FB"/>
+          <path d="M470 50v14M465 59l5 6 5-6" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </figure>
+    </div>
 
     <h2><span class="no">02</span><span class="zh">本机语音识别</span><span class="en">On-device speech</span></h2>
     <p>
@@ -160,24 +144,28 @@
       <span class="en">Transcription runs on Apple's on-device speech model. Audio is released from memory as soon as it is processed — never uploaded, never written to a recording file. It keeps working offline.</span>
     </p>
 
-    <h2><span class="no">03</span><span class="zh">逐字稿与工作区</span><span class="en">Transcripts &amp; workspace</span></h2>
-    <p>
-      <span class="zh">每节课自动存档为一个文件，按日期命名。工作区里可以重命名、拖动排序、建文件夹归档、批量删除，也可以一次导出为 txt（含原文、译文与要点）。macOS 上还能直接在访达中打开文件所在位置。</span>
-      <span class="en">Every session is saved as a dated file. In the workspace you can rename, reorder by dragging, group into folders, delete in bulk, or export to txt with the original text, translation and summaries. On macOS you can reveal a file in Finder.</span>
-    </p>
-    <figure class="figure-sm" aria-hidden="true">
-      <svg viewBox="0 0 520 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="20" y="38" width="140" height="64" rx="12" fill="#F7F9FD" stroke="#E8ECF4"/>
-        <line x1="38" y1="62" x2="110" y2="62" stroke="#DCE3EF" stroke-width="5" stroke-linecap="round"/>
-        <line x1="38" y1="80" x2="86" y2="80" stroke="#EDF1F8" stroke-width="5" stroke-linecap="round"/>
-        <rect x="176" y="26" width="140" height="64" rx="12" fill="#FFFFFF" stroke="#E8ECF4"/>
-        <line x1="194" y1="50" x2="266" y2="50" stroke="#DCE3EF" stroke-width="5" stroke-linecap="round"/>
-        <line x1="194" y1="68" x2="242" y2="68" stroke="#EDF1F8" stroke-width="5" stroke-linecap="round"/>
-        <rect x="332" y="38" width="140" height="64" rx="12" fill="#F7F9FD" stroke="#E8ECF4"/>
-        <line x1="350" y1="62" x2="422" y2="62" stroke="#DCE3EF" stroke-width="5" stroke-linecap="round"/>
-        <line x1="350" y1="80" x2="398" y2="80" stroke="#EDF1F8" stroke-width="5" stroke-linecap="round"/>
-      </svg>
-    </figure>
+    <div class="feature reverse">
+      <div class="feature-copy">
+        <h2><span class="no">03</span><span class="zh">逐字稿与工作区</span><span class="en">Transcripts &amp; workspace</span></h2>
+        <p>
+          <span class="zh">每节课自动存档为一个文件，按日期命名。工作区里可以重命名、拖动排序、建文件夹归档、批量删除，也可以一次导出为 txt（含原文、译文与要点）。macOS 上还能直接在访达中打开文件所在位置。</span>
+          <span class="en">Every session is saved as a dated file. In the workspace you can rename, reorder by dragging, group into folders, delete in bulk, or export to txt with the original text, translation and summaries. On macOS you can reveal a file in Finder.</span>
+        </p>
+      </div>
+      <figure class="figure-sm" aria-hidden="true">
+        <svg viewBox="0 0 520 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="38" width="140" height="64" rx="12" fill="#F7F9FD" stroke="#E8ECF4"/>
+          <line x1="38" y1="62" x2="110" y2="62" stroke="#DCE3EF" stroke-width="5" stroke-linecap="round"/>
+          <line x1="38" y1="80" x2="86" y2="80" stroke="#EDF1F8" stroke-width="5" stroke-linecap="round"/>
+          <rect x="176" y="26" width="140" height="64" rx="12" fill="#FFFFFF" stroke="#E8ECF4"/>
+          <line x1="194" y1="50" x2="266" y2="50" stroke="#DCE3EF" stroke-width="5" stroke-linecap="round"/>
+          <line x1="194" y1="68" x2="242" y2="68" stroke="#EDF1F8" stroke-width="5" stroke-linecap="round"/>
+          <rect x="332" y="38" width="140" height="64" rx="12" fill="#F7F9FD" stroke="#E8ECF4"/>
+          <line x1="350" y1="62" x2="422" y2="62" stroke="#DCE3EF" stroke-width="5" stroke-linecap="round"/>
+          <line x1="350" y1="80" x2="398" y2="80" stroke="#EDF1F8" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+      </figure>
+    </div>
 
     <h2><span class="no">04</span><span class="zh">可选云端模型</span><span class="en">Optional cloud models</span></h2>
     <p>
